@@ -1,0 +1,14 @@
+package string;
+
+public class stringbuilder {
+
+	public static void main(String[] args) {
+		StringBuilder sb = new StringBuilder("hello");
+		sb.append("world");
+		System.out.println(sb);
+
+	}
+
+}
+//insert()=insert character
+
