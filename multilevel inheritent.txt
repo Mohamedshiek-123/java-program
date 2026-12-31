@@ -1,0 +1,25 @@
+package inheritent;
+class animal1{
+	void eat(){
+	    System.out.println("This animal eats");
+	}
+}
+class dog2 extends animal1{
+	void braks() {
+	    System.out.println("dog braks");
+	}
+}
+class puppy extends dog2{
+	void weeps() {
+	    System.out.println("puppy weeps");
+	}    
+}
+public class multilevel {
+	public static void main(String[] args) {
+	    puppy p1=new puppy();
+	    p1.weeps();
+	    p1.braks();
+	    p1.eat();
+	} 
+
+}

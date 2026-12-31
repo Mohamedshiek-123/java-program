@@ -1,0 +1,42 @@
+package oops;
+class employee1{
+	private int empid;
+	private String name;
+	private int salary;
+	
+	public void setempid(int empid){
+		this.empid=empid;
+	}
+	public int getempid() {
+	    return empid;
+	}
+	
+	public void setname(String name) {
+		this.name=name;
+	}
+	
+	public String getname() {
+		return name;
+	}
+	public void setsalary(int salary) {
+		this.salary=salary;
+	}
+	public int getsalary(){
+		return salary;
+	}
+	
+}
+
+public class employee {
+
+	public static void main(String[] args) {
+		employee1 e=new employee1();
+		e.setempid(101);
+		e.setname("shiek");
+		e.setsalary(2000);
+		System.out.println("empid:"+e.getempid());
+		System.out.println("name:" + e.getname());
+		System.out.println("salary:"+e.getsalary());
+	}
+
+}
